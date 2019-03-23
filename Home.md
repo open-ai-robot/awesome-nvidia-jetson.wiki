@@ -3,7 +3,7 @@
 中国区购买 JetBot 的零件比较麻烦，所以整理了一个可以在国内购买的列表，欢迎一起更新汇总。
 本零件列表本人还没测试，欢迎纠正。
 
-[NVIDIA 原零件清单 Wiki](https://github.com/NVIDIA-AI-IOT/jetbot/wiki/bill-of-materials)
+[NVIDIA 官方零件清单 Wiki](https://github.com/NVIDIA-AI-IOT/jetbot/wiki/bill-of-materials)
 
 # Jetson Nano Essentials
 
@@ -30,3 +30,18 @@ USB cables | Right Angle 2-pack | 1 | - | [Taobao](https://detail.tmall.com/item
 PiOLED display | 128x32 OLED | 1 | - | [Taobao](https://detail.tmall.com/item.htm?spm=a230r.1.14.23.322d42a943CME8&id=575896526485&ns=1&abbucket=1), [mouser.cn](https://www.mouser.cn/ProductDetail/Adafruit/3527?qs=sGAEpiMZZMve4%2FbfQkoj%252BKNKEC%2FDF3VhLbgK%2FkCUREM%3D)
 Right-angle header (3 row) | 2x36 right angle header | 1 | - | [mouser.cn](https://www.mouser.cn/ProductDetail/Adafruit/1541?qs=%2Fha2pyFadujnLP0vhzH7wwNaOIVyfKHszE9YF0h23ndQPGeJtSJSJQ8Ikn4YepQa%2Fck%2F8Gt2uiqmVeQu5aKA3pMPRqi2jZnpv4fXXGOtOeA%3D)
   |   |   | -
+
+# Assembly hardware
+零件 | 规格 | 数量 | 成本 | 购买链接
+-- | -- | -- | -- | --
+Adhesive pads |   | 2 | 48 | - | -
+M2 screw | M2x8, Slef tapping | 20 | 100 | - | -
+M2 washer |   | 20 | 200 | - | -
+M3 screw | M3x25mm | 4 | 60 | - | -
+M3 nut | M3 | 4 | 100 | - | -
+Jumper wires | Female-female, 20cm/8-inch | 1 | 4 | - | -
+  |   |   |   | -
+
+
+
+# 3D Printed Components
