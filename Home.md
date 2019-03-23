@@ -1,6 +1,7 @@
 # NVIDIA JetBot DIY 资料汇总
 
 中国区购买 JetBot 的零件比较麻烦，所以整理了一个可以在国内购买的列表，欢迎一起更新汇总。
+本零件列表本人还没测试，欢迎纠正。
 
 # Jetson Nano Essentials
 
