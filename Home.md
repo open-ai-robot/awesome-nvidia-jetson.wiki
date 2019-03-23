@@ -8,7 +8,7 @@
 # Jetson Nano Essentials
 
 零件 | 规格 | 数量 | 成本 | 购买链接
--- | -- | -- | -- | --
+-- | -- | -- | -- | -- 
 Jetson Nano |   | 1 | - |  [Taobao](https://item.taobao.com/item.htm?spm=a1z10.5-c-s.w4002-18368805283.22.746af8c0pgI0GW&id=589486090213)
 Micro SD card | 64GB | 1 | - | [Taobao](https://detail.tmall.com/item.htm?id=579310557286&skuId=4149701839413)
 Power supply | Micro USB, 5V, 2.5A | 1 | - | [Taobao](https://item.taobao.com/item.htm?spm=a230r.1.14.50.435666c5WhKXkc&id=544203206917&ns=1&abbucket=1#detail), [mouser.cn](https://www.mouser.cn/ProductDetail/Adafruit/1995?qs=sGAEpiMZZMsMyYRRhGMFNuYiAdc55WZC1HmbAkLemYM%3D)
@@ -33,7 +33,7 @@ Right-angle header (3 row) | 2x36 right angle header | 1 | - | [mouser.cn](https
 
 # Assembly hardware
 零件 | 规格 | 数量/Jetbot | 数量/副 | 成本 | 购买链接
--- | -- | -- | -- | --
+-- | -- | -- | -- | -- |-- 
 Adhesive pads |   | 2 | 48 | - | -
 M2 screw | M2x8, Slef tapping | 20 | 100 | - | -
 M2 washer |   | 20 | 200 | - | -
