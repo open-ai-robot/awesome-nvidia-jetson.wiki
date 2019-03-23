@@ -32,7 +32,7 @@ Right-angle header (3 row) | 2x36 right angle header | 1 | - | [mouser.cn](https
   |   |   | -
 
 # Assembly hardware
-零件 | 规格 | 数量 | 成本 | 购买链接
+零件 | 规格 | 数量/Jetbot | 数量/副 | 成本 | 购买链接
 -- | -- | -- | -- | --
 Adhesive pads |   | 2 | 48 | - | -
 M2 screw | M2x8, Slef tapping | 20 | 100 | - | -
