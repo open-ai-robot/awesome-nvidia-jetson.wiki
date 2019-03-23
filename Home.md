@@ -16,11 +16,11 @@ Power supply | Micro USB, 5V, 2.5A | 1 | - | [Taobao](https://item.taobao.com/it
 # JetBot Components
 零件 | 规格 | 数量 | 成本 | 购买链接
 -- | -- | -- | -- | --
-Camera | "LI-IMX219-MIPI-FF-NANO" | 1 | - | -
-Wi-Fi card | Intel Wireless-AC 8265 | 1 | - | -
-Wi-Fi antenna | U.FL connectors | 2 | - | -
-Motor | "TT motor" with 200RPM gearbox | 2 | - | -
-Motor driver | TB6612, PCA9685 | 1 | - | -
+Camera | "LI-IMX219-MIPI-FF-NANO" | 1 | - | [Taobao](https://detail.tmall.com/item.htm?spm=a1z0d.6639537.1997196601.37.4db67484s83liZ&id=531911624931)
+Wi-Fi card | Intel Wireless-AC 8265 | 1 | - | [Taobao](https://item.taobao.com/item.htm?spm=a1z0d.6639537.1997196601.58.4db67484s83liZ&id=588165112467)
+Wi-Fi antenna | U.FL connectors | 2 | - | [Taobao](https://item.taobao.com/item.htm?spm=a1z0d.6639537.1997196601.47.4db67484s83liZ&id=563169667115)
+Motor | "TT motor" with 200RPM gearbox | 2 | - | [Taobao](https://item.taobao.com/item.htm?spm=a1z0d.6639537.1997196601.14.4db67484s83liZ&id=537900154210)
+Motor driver | TB6612, PCA9685 | 1 | - | [Taobao](https://detail.tmall.com/item.htm?spm=a1z0d.6639537.1997196601.4.4db67484s83liZ&id=552654313753)
 Wheel | 60mm wheel for "TT motor" | 2 | - | -
 Caster Ball | 1-inch POM ball | 1 | - | -
 Battery | 2x 3A output, 10000mAh | 1 | - | -
