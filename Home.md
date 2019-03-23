@@ -9,7 +9,7 @@
 -- | -- | -- | -- | --
 Jetson Nano |   | 1 | - |  [Taobao](https://item.taobao.com/item.htm?spm=a1z10.5-c-s.w4002-18368805283.22.746af8c0pgI0GW&id=589486090213)
 Micro SD card | 64GB | 1 | - | [Taobao](https://detail.tmall.com/item.htm?id=522148529624&ali_refid=a3_430582_1006:1110652113:N:%E5%AD%98%E5%82%A8%E5%8D%A1%2064g:d003e31bc2b39eba9c36c42c32c1b101&ali_trackid=1_d003e31bc2b39eba9c36c42c32c1b101&spm=a230r.1.14.8)
-Power supply | Micro USB, 5V, 2.5A | 1 | - | [Taobao](https://item.taobao.com/item.htm?spm=a230r.1.14.50.435666c5WhKXkc&id=544203206917&ns=1&abbucket=1#detail)
+Power supply | Micro USB, 5V, 2.5A | 1 | - | [Taobao](https://item.taobao.com/item.htm?spm=a230r.1.14.50.435666c5WhKXkc&id=544203206917&ns=1&abbucket=1#detail), [mouser.cn](https://www.mouser.cn/ProductDetail/Adafruit/1995?qs=sGAEpiMZZMsMyYRRhGMFNuYiAdc55WZC1HmbAkLemYM%3D)
   |   |   | - |  
 
 
@@ -19,13 +19,13 @@ Power supply | Micro USB, 5V, 2.5A | 1 | - | [Taobao](https://item.taobao.com/it
 Camera | "LI-IMX219-MIPI-FF-NANO" | 1 | - | [Taobao](https://detail.tmall.com/item.htm?spm=a1z0d.6639537.1997196601.37.4db67484s83liZ&id=531911624931)
 Wi-Fi card | Intel Wireless-AC 8265 | 1 | - | [Taobao](https://item.taobao.com/item.htm?spm=a1z0d.6639537.1997196601.58.4db67484s83liZ&id=588165112467)
 Wi-Fi antenna | U.FL connectors | 2 | - | [Taobao](https://item.taobao.com/item.htm?spm=a1z0d.6639537.1997196601.47.4db67484s83liZ&id=563169667115)
-Motor | "TT motor" with 200RPM gearbox | 2 | - | [Taobao](https://item.taobao.com/item.htm?spm=a1z0d.6639537.1997196601.14.4db67484s83liZ&id=537900154210)
-Motor driver | TB6612, PCA9685 | 1 | - | [Taobao](https://detail.tmall.com/item.htm?spm=a1z0d.6639537.1997196601.4.4db67484s83liZ&id=552654313753)
-Wheel | 60mm wheel for "TT motor" | 2 | - | -
-Caster Ball | 1-inch POM ball | 1 | - | -
-Battery | 2x 3A output, 10000mAh | 1 | - | -
-USB cables | Right Angle 2-pack | 1 | - | -
-PiOLED display | 128x32 OLED | 1 | - | -
-Right-angle header (3 row) | 2x36 right angle header | 1 | - | -
+Motor | "TT motor" with 200RPM gearbox | 2 | - | [Taobao](https://item.taobao.com/item.htm?spm=a1z0d.6639537.1997196601.14.4db67484s83liZ&id=537900154210), [mouser.cn](https://www.mouser.cn/ProductDetail/Adafruit/3777?qs=sGAEpiMZZMve4%2FbfQkoj%252BKdhJw%252Bqdavb%2F%252BnwS%2FUG9Ow%3D)
+Motor driver | TB6612, PCA9685 | 1 | - | [Taobao](https://detail.tmall.com/item.htm?spm=a1z0d.6639537.1997196601.4.4db67484s83liZ&id=552654313753), [mouser.cn](https://www.mouser.cn/ProductDetail/Adafruit/2927?qs=sGAEpiMZZMvI6uSdB0AenfyJlmbhKtWwyzmAeFyxu3U%3D)
+Wheel | 60mm wheel for "TT motor" | 2 | - | [mouser.cn](https://www.mouser.cn/ProductDetail/Adafruit/3757?qs=sGAEpiMZZMve4%2FbfQkoj%252BK%252BxUJoUfa%2FThgDPI46ZFDg%3D)
+Caster Ball | 1-inch POM ball | 1 | - | [Taobao](https://item.taobao.com/item.htm?spm=a230r.1.14.170.786a19917adQzK&id=568177901076&ns=1&abbucket=1#detail) 选25.4mm
+Battery | 2x 3A output, 10000mAh | 1 | - | [Taobao](https://detail.tmall.com/item.htm?spm=a230r.1.14.47.567c3578ImriCI&id=540269011112&ns=1&abbucket=1) 带双USB
+USB cables | Right Angle 2-pack | 1 | - | [Taobao](https://detail.tmall.com/item.htm?id=43144333772&ali_refid=a3_430582_1006:1109489700:N:usb%E5%BC%AF%E5%A4%B4:3609b2e97a5f43f1fd75c7d52e6fd388&ali_trackid=1_3609b2e97a5f43f1fd75c7d52e6fd388&spm=a230r.1.14.3&sku_properties=122216547:20213)
+PiOLED display | 128x32 OLED | 1 | - | [Taobao](https://detail.tmall.com/item.htm?spm=a230r.1.14.23.322d42a943CME8&id=575896526485&ns=1&abbucket=1), [mouser.cn](https://www.mouser.cn/ProductDetail/Adafruit/3527?qs=sGAEpiMZZMve4%2FbfQkoj%252BKNKEC%2FDF3VhLbgK%2FkCUREM%3D)
+Right-angle header (3 row) | 2x36 right angle header | 1 | - | [mouser.cn](https://www.mouser.cn/ProductDetail/Adafruit/1541?qs=%2Fha2pyFadujnLP0vhzH7wwNaOIVyfKHszE9YF0h23ndQPGeJtSJSJQ8Ikn4YepQa%2Fck%2F8Gt2uiqmVeQu5aKA3pMPRqi2jZnpv4fXXGOtOeA%3D)
   |   |   | -
 
