@@ -34,12 +34,12 @@ Right-angle header (3 row) | 2x36 right angle header | 1 | - | [mouser.cn](https
 # Assembly hardware
 零件 | 规格 | 数量/Jetbot | 数量/副 | 成本 | 购买链接
 -- | -- | -- | -- | -- |-- 
-Adhesive pads |   | 2 | 48 | - | -
-M2 screw | M2x8, Slef tapping | 20 | 100 | - | -
-M2 washer |   | 20 | 200 | - | -
-M3 screw | M3x25mm | 4 | 60 | - | -
-M3 nut | M3 | 4 | 100 | - | -
-Jumper wires | Female-female, 20cm/8-inch | 1 | 4 | - | -
+Adhesive pads |   | 2 | 48 | - | [Taobao](https://item.taobao.com/item.htm?spm=a230r.1.14.26.772414d8O0bp7O&id=9513332897&ns=1&abbucket=1#detail)
+M2 screw | M2x8, Slef tapping | 20 | 100 | - | [Taobao](https://detail.tmall.com/item.htm?spm=a1z10.3-b-s.w4011-18288959680.216.21d23b29eJWxeD&id=15763846355&rn=c15c4905178d2a5a844aa9b9174a01e5&abbucket=20&skuId=22002462004), 选 M2*8
+M2 washer |   | 20 | 200 | - | [Taobao](https://detail.tmall.com/item.htm?spm=a1z10.3-b-s.w4011-18288959680.77.1eaf3b29x0OKXJ&id=16441505147&rn=c9df01d604896c10e4aa4e39ee51a21f&abbucket=20&skuId=23701233586), 选M2*5*0.5
+M3 screw | M3x25mm | 4 | 60 | - | [Taobao](https://detail.tmall.com/item.htm?spm=a1z10.3-b-s.w4011-18288959680.216.21d23b29eJWxeD&id=15763846355&rn=c15c4905178d2a5a844aa9b9174a01e5&abbucket=20&skuId=53222520072), 选 M3*25
+M3 nut | M3 | 4 | 100 | - | [Taobao](https://detail.tmall.com/item.htm?spm=a1z10.3-b-s.w4011-18288959680.97.50fe3b29iRo3bq&id=43117538130&rn=d5cde9b532072f2fa684bc8a08da9a2b&abbucket=20&skuId=74762897042), 选M3
+Jumper wires | Female-female, 20cm/8-inch | 1 | 4 | - | [Taobao](https://item.taobao.com/item.htm?spm=a230r.1.14.211.6dbf3841ttq3Bl&id=40818283733&ns=1&abbucket=1#detail)
   |   |   |   | -
 
 
