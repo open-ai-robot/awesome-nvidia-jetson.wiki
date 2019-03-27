@@ -49,16 +49,16 @@ Jumper wires | Female-female, 20cm/8-inch | 1 | 4 | - | [Taobao](https://item.ta
 
 ### Model 1, Mini Robot Rover Chassis Kit - 2WD with DC Motors
 
-<img width="400" src="https://user-images.githubusercontent.com/799578/55073280-42729e80-50c8-11e9-97ff-828dd78df79d.png" alt="image">
+<img width="320" src="https://user-images.githubusercontent.com/799578/55073280-42729e80-50c8-11e9-97ff-828dd78df79d.png" alt="image">
 
-<img width="400" src="https://user-images.githubusercontent.com/799578/55074585-a185e280-50cb-11e9-9f04-fe0492c92033.png" alt="image">
+<img width="320" src="https://user-images.githubusercontent.com/799578/55074585-a185e280-50cb-11e9-9f04-fe0492c92033.png" alt="image">
 
 [Adafruit](https://www.adafruit.com/product/2939), [Mouser.cn](https://www.mouser.cn/ProductDetail/Adafruit/2939?qs=sGAEpiMZZMvI6uSdB0AenT%2FvQ0Peeh9%2F7pKy7XBfYUU%3D), [Taobao](https://item.taobao.com/item.htm?spm=a230r.1.14.35.22872267QvCabj&id=572284191021&ns=1&abbucket=1#detail)
 
 ### Model 2, Smart Motor Robot Car Chassis Kit for Arduino
 
-<img width="400" src="https://user-images.githubusercontent.com/799578/55072213-713b4580-50c5-11e9-9375-c928c6dcd33d.png" alt="image">
+<img width="320" src="https://user-images.githubusercontent.com/799578/55072213-713b4580-50c5-11e9-9375-c928c6dcd33d.png" alt="image">
 
-<img width="400" src="https://user-images.githubusercontent.com/799578/55072302-b2cbf080-50c5-11e9-976d-5df25a30d868.png" alt="image">
+<img width="320" src="https://user-images.githubusercontent.com/799578/55072302-b2cbf080-50c5-11e9-976d-5df25a30d868.png" alt="image">
 
 [Amazon](https://www.amazon.com/Emgreat%C2%AE-Chassis-Encoder-wheels-Battery/dp/B00GLO5SMY/ref=sr_1_22?crid=3CQA2604A0IIZ&keywords=arduino+car&qid=1553685564&s=gateway&sprefix=arduino+car%2Caps%2C361&sr=8-22), [Taobao](https://item.taobao.com/item.htm?spm=a230r.1.14.160.4e3058d58fdH3n&id=562562707881&ns=1&abbucket=1#detail)
