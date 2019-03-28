@@ -26,7 +26,7 @@ Motor driver | TB6612, PCA9685 | 1 | - | [Taobao](https://detail.tmall.com/item.
 Wheel | 60mm wheel for "TT motor" | 2 | - | [mouser.cn](https://www.mouser.cn/ProductDetail/Adafruit/3757?qs=sGAEpiMZZMve4%2FbfQkoj%252BK%252BxUJoUfa%2FThgDPI46ZFDg%3D)
 Caster Ball | 1-inch POM ball | 1 | - | [Taobao](https://item.taobao.com/item.htm?spm=a230r.1.14.170.786a19917adQzK&id=568177901076&ns=1&abbucket=1#detail) 选25.4mm
 Battery | 2x 3A output, 10000mAh | 1 | - | [Taobao](https://detail.tmall.com/item.htm?spm=a230r.1.14.47.567c3578ImriCI&id=540269011112&ns=1&abbucket=1) 带双USB
-USB cables | Right Angle 2-pack | 1 | - | [Taobao](https://detail.tmall.com/item.htm?id=43144333772&ali_refid=a3_430582_1006:1109489700:N:usb%E5%BC%AF%E5%A4%B4:3609b2e97a5f43f1fd75c7d52e6fd388&ali_trackid=1_3609b2e97a5f43f1fd75c7d52e6fd388&spm=a230r.1.14.3&sku_properties=122216547:20213)
+USB cables | Right Angle 2-pack | 1 | - | [Taobao](https://detail.tmall.com/item.htm?id=43144333772&ali_refid=a3_430582_1006:1109489700:N:usb%E5%BC%AF%E5%A4%B4:3609b2e97a5f43f1fd75c7d52e6fd388&ali_trackid=1_3609b2e97a5f43f1fd75c7d52e6fd388&spm=a230r.1.14.3&sku_properties=122216547:20213), 选右对右
 PiOLED display | 128x32 OLED | 1 | - | [Taobao](https://detail.tmall.com/item.htm?spm=a230r.1.14.23.322d42a943CME8&id=575896526485&ns=1&abbucket=1), [mouser.cn](https://www.mouser.cn/ProductDetail/Adafruit/3527?qs=sGAEpiMZZMve4%2FbfQkoj%252BKNKEC%2FDF3VhLbgK%2FkCUREM%3D)
 Right-angle header (3 row) | 2x36 right angle header | 1 | - | [mouser.cn](https://www.mouser.cn/ProductDetail/Adafruit/1541?qs=%2Fha2pyFadujnLP0vhzH7wwNaOIVyfKHszE9YF0h23ndQPGeJtSJSJQ8Ikn4YepQa%2Fck%2F8Gt2uiqmVeQu5aKA3pMPRqi2jZnpv4fXXGOtOeA%3D)
   |   |   | -
