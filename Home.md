@@ -45,7 +45,7 @@ Jumper wires | Female-female, 20cm/8-inch | 1 | 4 | - | [Taobao](https://item.ta
 
 
 # 3D Printed Components
-[下载官方的三维模具](https://github.com/NVIDIA-AI-IOT/jetbot/wiki/bill-of-materials#3d-printed-components)，用任意在线打印服务打印。或者用以下的智能可编程小车模型替换：
+[下载官方的三维模具](https://github.com/NVIDIA-AI-IOT/jetbot/wiki/bill-of-materials#3d-printed-components)，用任意在线打印服务打印。或者用以下的小车模型替换：
 
 ### Model 1, Mini Robot Rover Chassis Kit - 2WD with DC Motors
 
