@@ -3,7 +3,9 @@
 中国区购买 JetBot 的零件比较麻烦，所以整理了一个可以在国内购买的列表，欢迎一起更新汇总。
 本零件列表本人还没测试，欢迎纠正。
 
-[NVIDIA 官方零件清单 Wiki](https://github.com/NVIDIA-AI-IOT/jetbot/wiki/bill-of-materials)
+[NVIDIA 官方零件清单 Wiki](https://github.com/NVIDIA-AI-IOT/jetbot/wiki/bill-of-materials).
+
+**欢迎讨论[免零件小车模型替换方案](https://github.com/open-ai-robot/NVIDIA-JetBot-Diy/issues/3)**.
 
 # Jetson Nano Essentials
 
