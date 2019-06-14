@@ -64,3 +64,6 @@ Jumper wires | Female-female, 20cm/8-inch | 1 | 4 | - | [Taobao](https://item.ta
 <img width="320" src="https://user-images.githubusercontent.com/799578/55072302-b2cbf080-50c5-11e9-976d-5df25a30d868.png" alt="image">
 
 [Amazon](https://www.amazon.com/Emgreat%C2%AE-Chassis-Encoder-wheels-Battery/dp/B00GLO5SMY/ref=sr_1_22?crid=3CQA2604A0IIZ&keywords=arduino+car&qid=1553685564&s=gateway&sprefix=arduino+car%2Caps%2C361&sr=8-22), [Taobao](https://item.taobao.com/item.htm?spm=a230r.1.14.160.4e3058d58fdH3n&id=562562707881&ns=1&abbucket=1#detail)
+
+# 组装
+参看[组装教程](https://github.com/NVIDIA-AI-IOT/jetbot/wiki/Hardware-Setup)
